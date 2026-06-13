@@ -35,7 +35,7 @@ namespace EXAMENSG
 
         private void descargarToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            textBox5.Text = x1.Descargar();
+            textBox6.Text = x1.Descargar();
         }
 
 
