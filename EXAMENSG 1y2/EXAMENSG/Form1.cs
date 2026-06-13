@@ -30,6 +30,7 @@ namespace EXAMENSG
         private void cargarToolStripMenuItem_Click(object sender, EventArgs e)
         {
             x1.CargarRandom(int.Parse(textBox1.Text), int.Parse(textBox2.Text), int.Parse(textBox3.Text), int.Parse(textBox4.Text));
+            textBox5.Text = x1.Descargar();
         }
 
 
